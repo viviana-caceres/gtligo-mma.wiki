@@ -4,9 +4,9 @@ Here I will keep track of all the documents and webpages related to my work with
 Our goal is to develop a search pipeline that identifies gravitational wave signals associated with neutrino detections. To do this, we will branch off of the existing [PyCBC](https://github.com/gwastro/pycbc) pipeline, much like [PyGRB](https://github.com/gwastro/pycbc/wiki/PyGRB) does. 
 ## Progress
 I can split up my work so far in three sections:
-1. SUMMER 2021 (REU) - Template bank reduction, data size tests
-2. FALL 2021 - Injection study
-3. SPRING 2022 - PyGRB work
+1. SUMMER 2021 (REU) - [Template bank reduction, data size tests](https://docs.google.com/document/d/1QZGf2WY52p7OaR2OGgIonLlcHl-sLRI_KUvpzuyFjBE/edit?usp=sharing)
+2. FALL 2021 - [Injection Study](https://docs.google.com/document/d/1fDd6Lds2WBs9-p4-7SdXuAZ2QTNj9NtP2MjhLpADHMM/edit?usp=sharing)
+3. SPRING 2022 - [PyGRB work](https://docs.google.com/document/d/1D663jmzAq7xwUONH3d2NeiSxiA9rl3VVFIWOVH81w-U/edit?pli=1)
 ## Useful Links
 Here are some of the most helpful papers and websites that have helped me throughout.
 * [The PyCBC search for gravitational waves from compact binary coalescence](https://arxiv.org/pdf/1508.02357.pdf) - This is a thorough explanation of what PyCBC does. It is pretty technical, so it might be an overwhelming first read. 
