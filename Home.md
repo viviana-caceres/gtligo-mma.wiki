@@ -1,5 +1,5 @@
 # Welcome to Viviana's GT LIGO MMA Wiki!
-Here I will keep track of all the documents and webpages related to my work with the multi-messenger astronomy group (specifically PyNu) in Georgia Tech LIGO.  
+Here I will keep track of all the documents and webpages related to my work with the multi-messenger astronomy group (specifically PyNu) in Georgia Tech LIGO. 
 ## Context
 Our goal is to develop a search pipeline that identifies gravitational wave signals associated with neutrino detections. To do this, we will branch off of the existing [PyCBC](https://github.com/gwastro/pycbc) pipeline, much like [PyGRB](https://github.com/gwastro/pycbc/wiki/PyGRB) does. 
 ## Progress
