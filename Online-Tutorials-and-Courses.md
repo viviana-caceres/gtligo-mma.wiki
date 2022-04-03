@@ -6,7 +6,9 @@ Here are some websites that have tutorials or mini online courses that might hel
 * [Git/GitHub Stuff](https://docs.github.com/en/get-started/quickstart/git-and-github-learning-resources)
 
 # LIGO-Specific Links
-* [LIGO Open Data Workshop](https://gw-odw.thinkific.com/courses/take/gw-open-data-workshop-4/)
-* [PyCBC Tutorials](https://github.com/gwastro/PyCBC-Tutorials)
 * [Interactive LIGO Apps](https://www.gw-openscience.org/interactive/)
+* [LIGO Open Data Workshop](https://gw-odw.thinkific.com/courses/take/gw-open-data-workshop-4/)
+* [Install PyCBC](https://pycbc.org/pycbc/latest/html/install.html)
+* [PyCBC Tutorials](https://github.com/gwastro/PyCBC-Tutorials)
+* [Contribute to PyCBC](https://github.com/gwastro/pycbc/blob/master/CONTRIBUTING.md)
 * [How to run PyGRB Offline](https://wiki.ligo.org/Bursts/O3bShortGRBs)
