@@ -9,8 +9,8 @@ Viviana's Work:
 3. SPRING 2022 - [PyGRB work](https://docs.google.com/document/d/1D663jmzAq7xwUONH3d2NeiSxiA9rl3VVFIWOVH81w-U/edit?pli=1)
 ## Useful Links
 Here are some of the most helpful papers and documentation websites.
-* [The PyCBC search for gravitational waves from compact binary coalescence](https://arxiv.org/pdf/1508.02357.pdf) - This is a thorough explanation of what PyCBC does. It is pretty technical, so it might be an overwhelming first read. 
-* [Detecting binary compact-object mergers with gravitational waves: Understanding and Improving the sensitivity of the PyCBC search](https://arxiv.org/pdf/1705.01513.pdf) - This has a great introduction with an overview of what PyCBC does, and also includes info on how they make PyCBC more sensitive. It is shorter than (Usman, 2016) so it might be easier to digest. 
+* [The PyCBC search for gravitational waves from compact binary coalescences](https://arxiv.org/pdf/1508.02357.pdf) - This is a thorough explanation of what PyCBC does. It is pretty technical, so it might be an overwhelming first read. 
+* [Detecting binary compact-object mergers with gravitational waves: Understanding and Improving the sensitivity of the PyCBC search](https://arxiv.org/pdf/1705.01513.pdf) - This has a great introduction with an overview of what PyCBC does, and also includes info on how they make PyCBC more sensitive. It is shorter than (Usman, 2016) so it might be easier to digest, but it also assumes you read the Usman paper first. 
 * [IGWN Grid Computing](https://computing.docs.ligo.org/guide/): Everything you need to work with the remote computing in the gravitational wave community.  
 
 
