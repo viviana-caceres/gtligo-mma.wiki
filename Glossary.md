@@ -11,4 +11,4 @@ General definitions that may come in handy for total beginners.
 **parse** - "translate" for coding (eg. one might parse a string on the command line to be read by a Python code.) \
 **right ascension** - celestial equivalent of longitude. Just like longitude measures the angular distance  that you are east from a certain “zero” point on the sphere that is Earth, right ascension measures the angular distance an object is eastward from a “zero” point in the celestial sphere \
 **UT1 (Universal Time 1)** - the time scale used for most common purposes, based on the Sun and Earth’s rotation. The length of a second or a day may vary in UT1 from one year to another. \
-**UTC (Coordinated Universal Time)** - time scale based on atomic clocks. The length of a second is always the same. \
+**UTC (Coordinated Universal Time)** - time scale based on atomic clocks. The length of a second is always the same. 
