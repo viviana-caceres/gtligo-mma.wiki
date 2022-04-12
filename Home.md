@@ -7,6 +7,10 @@ Viviana's Work:
 1. SUMMER 2021 (REU) - [Template bank reduction, data size tests](https://docs.google.com/document/d/1QZGf2WY52p7OaR2OGgIonLlcHl-sLRI_KUvpzuyFjBE/edit?usp=sharing)
 2. FALL 2021 - [Injection Study](https://docs.google.com/document/d/1fDd6Lds2WBs9-p4-7SdXuAZ2QTNj9NtP2MjhLpADHMM/edit?usp=sharing)
 3. SPRING 2022 - [PyGRB work](https://docs.google.com/document/d/1D663jmzAq7xwUONH3d2NeiSxiA9rl3VVFIWOVH81w-U/edit?pli=1)
+
+Shamita's Work:
+Add here!
+
 ## Useful Links
 Here are some of the most helpful papers and documentation websites.
 * [The PyCBC search for gravitational waves from compact binary coalescences](https://arxiv.org/pdf/1508.02357.pdf) - This is a thorough explanation of what PyCBC does. It is pretty technical, so it might be an overwhelming first read. 
