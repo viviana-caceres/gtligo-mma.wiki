@@ -3,7 +3,7 @@ General definitions that may come in handy for total beginners.
 ***
 
 **chirp mass** - unit that describes the mass of a two-body system. Specifically, it determines the leading-order orbital evolution of the system as a result of energy loss from emitting gravitational waves. Mathematically, it is M = (m1m2)3/5/(m1+m2)⅕ \
-**declination** - celestial equivalent of latitude. Just like latitude measures the angular distance that you are north or south from a certain “zero” point on the sphere that is Earth, right ascension measures the angular distance an object is north or south from a “zero” point in the celestial sphere.
+**declination** - celestial equivalent of latitude. Just like latitude measures the angular distance that you are north or south from a certain “zero” point on the sphere that is Earth, right ascension measures the angular distance an object is north or south from a “zero” point in the celestial sphere. \
 **GPS Time** - count of the number of seconds since 12:00 AM on January 6, 1980 \
 **Modified Julian Day** - gives the number of days since midnight on November 17, 1858 \
 **muon** - elementary particle similar to an electron but a mass 200 times greater, its neutrino counterpart is the muon neutrino \
