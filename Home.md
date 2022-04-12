@@ -6,6 +6,9 @@ Our goal is to develop a search pipeline that identifies gravitational wave sign
 Hannah's Work:
 Add here!
 
+Erin's Work:
+Add here!
+
 Viviana's Work:
 1. SUMMER 2021 (REU) - [Template bank reduction, data size tests](https://docs.google.com/document/d/1QZGf2WY52p7OaR2OGgIonLlcHl-sLRI_KUvpzuyFjBE/edit?usp=sharing)
 2. FALL 2021 - [Injection Study](https://docs.google.com/document/d/1fDd6Lds2WBs9-p4-7SdXuAZ2QTNj9NtP2MjhLpADHMM/edit?usp=sharing)
