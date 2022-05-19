@@ -4,6 +4,7 @@ Here are some websites that have tutorials or mini online courses that might hel
 * [Navigating the command line](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Understanding_client-side_tools/Command_line)
 * [HTCondor Exercises](https://opensciencegrid.org/virtual-school-2021/materials/htcondor/part1-ex1-login/)
 * [Git/GitHub Stuff](https://docs.github.com/en/get-started/quickstart/git-and-github-learning-resources)
+* [Jupyter Notebook Tutorial Video](https://www.youtube.com/watch?v=HW29067qVWk&t=864s)
 
 # LIGO-Specific Links
 * [Interactive LIGO Apps](https://www.gw-openscience.org/interactive/)
