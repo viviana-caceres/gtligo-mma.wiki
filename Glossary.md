@@ -6,7 +6,7 @@ General definitions that may come in handy for total beginners.
 **declination** - celestial equivalent of latitude. Just like latitude measures the angular distance that you are north or south from a certain “zero” point on the sphere that is Earth, right ascension measures the angular distance an object is north or south from a “zero” point in the celestial sphere. \
 **glitch** - short bursts of noise detected by LIGO. can come from a huge variety of sources. much of LIGO research is dedicated to reducing the effect of these glitches on different analyses ("glitch cleaning") so as not to confuse them with actual gravitational wave signals. \
 **GPS Time** - count of the number of seconds since 12:00 AM on January 6, 1980 \
-**injection** - a fake gravitational wave signal that is created and inserted into data, whether by coding it in or by physically moving the LIGO detectors as if a gravitational wave was passing through. these are useful for testing how good our programs are at detecting signals. \
+**injection** - a fake gravitational wave signal that is created and inserted into data, either by coding it in or by physically moving the LIGO detectors as if a gravitational wave was passing through. these are useful for testing how good our programs are at detecting signals. \
 **Modified Julian Day** - gives the number of days since midnight on November 17, 1858 \
 **muon** - elementary particle similar to an electron but a mass 200 times greater, its neutrino counterpart is the muon neutrino \
 **neutrino** - elementary particle that is very similar to an electron but has no electric charge and a very small mass, and therefore only interacts through the weak nuclear force and gravity \
