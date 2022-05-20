@@ -7,6 +7,8 @@ Here are some websites that have tutorials or mini online courses that might hel
 * [Jupyter Notebook Tutorial Video](https://www.youtube.com/watch?v=HW29067qVWk&t=864s)
 
 # LIGO-Specific Links
+* [LIGO Beginner's Guide] (https://dcc.ligo.org/DocDB/0112/P1400033/014/LIGO_Scientific_CollaborationBeginner_s_Guide.pdf)
+* [LSC Abbreviations and Acronyms](https://dcc.ligo.org/DocDB/0002/M080375/025/M080375-v25%20Abbreviations%20and%20Acronyms.pdf)
 * [Interactive LIGO Apps](https://www.gw-openscience.org/interactive/)
 * [LIGO Open Data Workshop](https://gw-odw.thinkific.com/courses/take/gw-open-data-workshop-4/)
 * [Install PyCBC](https://pycbc.org/pycbc/latest/html/install.html)
