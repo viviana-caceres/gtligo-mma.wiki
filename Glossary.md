@@ -13,7 +13,7 @@ General definitions that may come in handy for total beginners.
 **muon** - elementary particle similar to an electron but a mass 200 times greater, its neutrino counterpart is the muon neutrino \
 **neutrino** - elementary particle that is very similar to an electron but has no electric charge and a very small mass, and therefore only interacts through the weak nuclear force and gravity \
 **parse** - "translate" a string from one programming language to another (eg. one might parse a string on the command line to be read by a Python code.) \
-PSD - power spectral density. shows what a time series looks like in the frequency domain. \
+**PSD** - power spectral density. shows what a time series looks like in the frequency domain. \
 **strain** - the amount by which the lengths of LIGO arms change whenever a gravitational wave or any other source of noise is detected. it is a dimensionless value because it is measured relative to their original lengths. \
 **right ascension** - celestial equivalent of longitude. Just like longitude measures the angular distance  that you are east from a certain “zero” point on the sphere that is Earth, right ascension measures the angular distance an object is eastward from a “zero” point in the celestial sphere. \
 **ringdown** - refers to when two compact objected that have merged settle down to a stable form. \
