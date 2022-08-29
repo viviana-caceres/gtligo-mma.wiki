@@ -6,10 +6,12 @@ Our goal is to develop a search pipeline that identifies gravitational wave sign
 ## Goals
 **Progress report + writing meetings:** 
 
-Oct 3rd, Nov 7th, Dec 5th. 
+Oct 3rd, Nov 7th, Dec 5th.
+ 
 **Hackathons: **
 
 Mondays 2pm Eastern
+
 **Paper writing: **
 
 Dec 15th: Full draft complete
