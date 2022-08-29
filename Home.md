@@ -16,7 +16,7 @@ Viviana's Work:
 4. SUMMER 2022 - [Inpainting for Glitch Mitigation in Bilby](https://dcc.ligo.org/LIGO-T2200159)
 
 Shamita's Work:
-Add here! 
+Temp paper doc: https://docs.google.com/document/d/1nJhKKiT2UasMTCRuUg1xxUW1Y-Xeqm_KHzGT26mq4bY/edit
 
 Alex's Work:
 Add here!
