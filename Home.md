@@ -4,11 +4,11 @@ Here is a record of the documents and webpages related to the multi-messenger as
 Our goal is to develop a search pipeline that identifies gravitational wave signals associated with neutrino detections. To do this, we will branch off of the existing [PyCBC](https://github.com/gwastro/pycbc) pipeline, much like [PyGRB](https://github.com/gwastro/pycbc/wiki/PyGRB) does.
 
 ## Goals
-#### Progress report + writing meetings: 
+**Progress report + writing meetings:** 
 Oct 3rd, Nov 7th, Dec 5th. 
-#### Hackathons: 
+**Hackathons: **
 Mondays 2pm Eastern
-#### Paper writing: 
+**Paper writing: **
 Dec 15th: Full draft complete
  
 ## Progress
