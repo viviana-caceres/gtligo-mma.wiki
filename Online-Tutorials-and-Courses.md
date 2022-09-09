@@ -5,6 +5,7 @@ Here are some websites that have tutorials or mini online courses that might hel
 * [HTCondor Exercises](https://opensciencegrid.org/virtual-school-2021/materials/htcondor/part1-ex1-login/)
 * [Git/GitHub Stuff](https://docs.github.com/en/get-started/quickstart/git-and-github-learning-resources)
 * [Jupyter Notebook Tutorial Video](https://www.youtube.com/watch?v=HW29067qVWk&t=864s)
+> [How to add a conda environment as a kernel in your Jupyter notebook](https://medium.com/@nrk25693/how-to-add-your-conda-environment-to-your-jupyter-notebook-in-just-4-steps-abeab8b8d084)
 
 # LIGO-Specific Links
 Links marked with an asterisk require a LIGO account. 
