@@ -29,8 +29,9 @@ Viviana's Work:
 5. FALL 2022 - [Progress Report #1](https://www.overleaf.com/read/mgsffkfpxsrn)
 
 Shamita's Work:
-  
-     Progress Report 1 Link: https://docs.google.com/document/d/1lKglHG2Flw_7IlCUZB5UBVN1l_malp6_/edit?usp=sharing&ouid=117405271639386272724&rtpof=true&sd=true
+     Temp paper doc: [Temp Paper Doc](https://docs.google.com/document/d/1nJhKKiT2UasMTCRuUg1xxUW1Y-Xeqm_KHzGT26mq4bY/edit)
+
+     Progress Report 1 Link: (https://docs.google.com/document/d/1lKglHG2Flw_7IlCUZB5UBVN1l_malp6_/edit?usp=sharing&ouid=117405271639386272724&rtpof=true&sd=true)
 
 Alex's Work:
 Add here!
