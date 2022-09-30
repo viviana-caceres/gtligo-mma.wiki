@@ -13,6 +13,7 @@ Mondays 2pm Eastern
 
 **Paper writing:**
 [Paper Repository](https://github.com/hannah-griggs/pynu-methodspaper)
+
 Dec 15th: Full draft complete
  
 ## Progress
