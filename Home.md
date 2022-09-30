@@ -24,9 +24,9 @@ Add here!
 Viviana's Work:
 1. SUMMER 2021 (REU) - [Template bank reduction, data size tests](https://docs.google.com/document/d/1QZGf2WY52p7OaR2OGgIonLlcHl-sLRI_KUvpzuyFjBE/edit?usp=sharing)
 2. FALL 2021 - [Injection Study](https://docs.google.com/document/d/1fDd6Lds2WBs9-p4-7SdXuAZ2QTNj9NtP2MjhLpADHMM/edit?usp=sharing)
-3. SPRING 2022 - [PyGRB work](https://docs.google.com/document/d/1D663jmzAq7xwUONH3d2NeiSxiA9rl3VVFIWOVH81w-U/edit?pli=1)
+3. SPRING 2022 - [PyGRB work](https://docs.google.com/document/d/1D663jmzAq7xwUONH3d2NeiSxiA9rl3VVFIWOVH81w-U/edit?pli=1) \
 4. SUMMER 2022 - [Inpainting for Glitch Mitigation in Bilby](https://dcc.ligo.org/LIGO-T2200159)
-[Progress Report #1](https://www.overleaf.com/read/mgsffkfpxsrn)
+5. FALL 2022 - [Progress Report #1](https://www.overleaf.com/read/mgsffkfpxsrn)
 
 Shamita's Work:
 Temp paper doc: https://docs.google.com/document/d/1nJhKKiT2UasMTCRuUg1xxUW1Y-Xeqm_KHzGT26mq4bY/edit
