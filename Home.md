@@ -19,25 +19,24 @@ Mondays 2pm Eastern
 * Dec 15th: Full draft complete
  
 ## Progress
-Hannah's Work:
+# Hannah's Work:
 1. Hannah needs to get better at documenting her work, but here's my home base for now: [Hannah's GTLigo folder](https://drive.google.com/drive/folders/1vpRBUXi6u0dayk8Cke0w-ptqNsxhSYZ9?usp=sharing)
 2. PyNu Test [Spreadsheet](https://docs.google.com/spreadsheets/d/16mPD1rpsIuGcgufrKNyjR7rIVGNgiPHuE_2RW3mgDXg/edit?usp=sharing)
 
-Erin's Work:
+# Erin's Work:
 Add here!
 
-Viviana's Work:
+# Viviana's Work:
 1. SUMMER 2021 (REU) - [Template bank reduction, data size tests](https://docs.google.com/document/d/1QZGf2WY52p7OaR2OGgIonLlcHl-sLRI_KUvpzuyFjBE/edit?usp=sharing)
 2. FALL 2021 - [Injection Study](https://docs.google.com/document/d/1fDd6Lds2WBs9-p4-7SdXuAZ2QTNj9NtP2MjhLpADHMM/edit?usp=sharing)
 3. SPRING 2022 - [PyGRB work](https://docs.google.com/document/d/1D663jmzAq7xwUONH3d2NeiSxiA9rl3VVFIWOVH81w-U/edit?pli=1) \
 4. SUMMER 2022 - [Inpainting for Glitch Mitigation in Bilby](https://dcc.ligo.org/LIGO-T2200159)
 5. FALL 2022 - [Progress Report #1](https://www.overleaf.com/read/mgsffkfpxsrn)
 
-Shamita's Work:
+# Shamita's Work:
 
-Temp paper doc: [Temp Paper Doc](https://docs.google.com/document/d/1nJhKKiT2UasMTCRuUg1xxUW1Y-Xeqm_KHzGT26mq4bY/edit)
-
-Progress Report 1 Link: [Progress Report 1](https://docs.google.com/document/d/1lKglHG2Flw_7IlCUZB5UBVN1l_malp6_/edit?usp=sharing&ouid=117405271639386272724&rtpof=true&sd=true)
+* Temp paper doc: [Temp Paper Doc](https://docs.google.com/document/d/1nJhKKiT2UasMTCRuUg1xxUW1Y-Xeqm_KHzGT26mq4bY/edit)
+* Progress Report 1 Link: [Progress Report 1](https://docs.google.com/document/d/1lKglHG2Flw_7IlCUZB5UBVN1l_malp6_/edit?usp=sharing&ouid=117405271639386272724&rtpof=true&sd=true)
 
 Alex's Work:
 Add here!
