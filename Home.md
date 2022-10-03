@@ -17,7 +17,8 @@ Mondays 2pm Eastern
  
 ## Progress
 Hannah's Work:
-Hannah needs to get better at documenting her work, but here's my home base for now: [Hannah's GTLigo folder](https://drive.google.com/drive/folders/1vpRBUXi6u0dayk8Cke0w-ptqNsxhSYZ9?usp=sharing)
+1. Hannah needs to get better at documenting her work, but here's my home base for now: [Hannah's GTLigo folder](https://drive.google.com/drive/folders/1vpRBUXi6u0dayk8Cke0w-ptqNsxhSYZ9?usp=sharing)
+2. PyNu Test [Spreadsheet](https://docs.google.com/spreadsheets/d/16mPD1rpsIuGcgufrKNyjR7rIVGNgiPHuE_2RW3mgDXg/edit?usp=sharing)
 
 Erin's Work:
 Add here!
