@@ -5,7 +5,7 @@ Our goal is to develop a search pipeline that identifies gravitational wave sign
 
 ## Goals
 **Progress report + writing meetings:** 
-**Oct 3rd**, **Nov 7th**, **Dec 5th**.
+First Monday of the month.
 (Published here the Friday before if possible)
  
 **Hackathons:**
@@ -13,6 +13,9 @@ Mondays 2pm Eastern
 
 **Paper writing:**
 * [Paper Repository](https://github.com/hannah-griggs/pynu-methodspaper)
+* Oct 3rd: Progress report #1
+* Nov 7th: Progress report #2
+* Dec 5th: Progress report #3
 * Dec 15th: Full draft complete
  
 ## Progress
