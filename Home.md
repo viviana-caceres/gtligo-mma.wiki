@@ -37,6 +37,7 @@ Add here!
 
 * Temp paper doc: [Temp Paper Doc](https://docs.google.com/document/d/1nJhKKiT2UasMTCRuUg1xxUW1Y-Xeqm_KHzGT26mq4bY/edit)
 * Progress Report 1 Link: [Progress Report 1](https://docs.google.com/document/d/1lKglHG2Flw_7IlCUZB5UBVN1l_malp6_/edit?usp=sharing&ouid=117405271639386272724&rtpof=true&sd=true)
+* Progress Report 2 Link: [Progress Report 2](https://docs.google.com/document/d/1mDmui_DMIkRghFlM65LY7C1vUOZshiIp/edit?usp=sharing&ouid=117405271639386272724&rtpof=true&sd=true)
 
 ### Alex's Work:
 Add here!
